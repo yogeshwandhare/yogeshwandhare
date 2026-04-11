@@ -27,7 +27,7 @@
 &nbsp;
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/yogeshwandhare)
 &nbsp;
-[![Gmail](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:yogesh@example.com)
+[![Gmail](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:yogeshwandharee@gmail.com)
 &nbsp;
 [![Portfolio](https://img.shields.io/badge/Portfolio-00D9FF?style=for-the-badge&logo=vercel&logoColor=black)](https://yogeshwandhare.dev)
 &nbsp;
@@ -293,7 +293,7 @@ print(me.mission())
   <img src="https://img.shields.io/badge/LinkedIn-Let's_Connect!-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 &nbsp;
-<a href="mailto:yogesh@example.com">
+<a href="mailto:yogeshwandharee@gmail.com">
   <img src="https://img.shields.io/badge/Email-Say_Hi!-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 &nbsp;
@@ -336,6 +336,7 @@ print(me.mission())
 <br/>
 
 ```python
+epoch = 0
 while True:
     eat()
     code_ml_models()
@@ -344,6 +345,7 @@ while True:
     if epoch % 100 == 0:
         sleep()   # optional 😅
     # loss decreasing... model improving... life is good ✅
+    epoch += 1
 ```
 
 <br/>
@@ -364,6 +366,6 @@ while True:
 
 **⭐ If you find my work useful, please consider starring my repos!**
 
-Made with 🧠 + ☕ + 🔥 by **Yogesh Wandhare** &nbsp;|&nbsp; Last updated: 2025
+Made with 🧠 + ☕ + 🔥 by **Yogesh Wandhare** &nbsp;|&nbsp; Last updated: 2026
 
 </div>
