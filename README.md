@@ -48,7 +48,7 @@
 ```python
 class YogeshWandhare:
     def __init__(self):
-        self.name        = "Yogesh Wandhare"
+        self.name        = "Yog Wandhare"
         self.role        = "AI/ML Engineer & Data Scientist"
         self.location    = "India 🇮🇳"
         self.passion     = ["Machine Learning", "Deep Learning",
