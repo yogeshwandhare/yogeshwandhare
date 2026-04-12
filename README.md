@@ -223,7 +223,7 @@
 
 <br/><br/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yogeshwandhare&layout=donut&theme=tokyonight&hide_border=true&title_color=a855f7&text_color=e2e8f0&bg_color=0d1117&langs_count=6" width="36%" />
+<img src="https://raw.githubusercontent.com/yogeshwandhare/yogeshwandhare/main/profile/top-langs.svg" width="36%" />
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=yogeshwandhare&theme=tokyonight&utcOffset=5.5" width="56%" />
 
 </div>
