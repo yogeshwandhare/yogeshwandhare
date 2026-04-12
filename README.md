@@ -218,12 +218,12 @@
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/yogeshwandhare/yogeshwandhare/main/profile/stats.svg" width="49%" />
+<!-- <img src="https://raw.githubusercontent.com/yogeshwandhare/yogeshwandhare/main/profile/stats.svg" width="49%" /> -->
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=yogeshwandhare&theme=tokyonight&hide_border=true&background=0d1117&stroke=a855f7&ring=7c3aed&fire=c084fc&currStreakNum=e2e8f0&sideNums=e2e8f0&currStreakLabel=a855f7&sideLabels=a855f7&dates=94a3b8" width="49%" />
 
 <br/><br/>
 
-<img src="https://raw.githubusercontent.com/yogeshwandhare/yogeshwandhare/main/profile/top-langs.svg" width="36%" />
+<!-- <img src="https://raw.githubusercontent.com/yogeshwandhare/yogeshwandhare/main/profile/top-langs.svg" width="36%" /> -->
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=yogeshwandhare&theme=tokyonight&utcOffset=5.5" width="56%" />
 
 </div>
@@ -248,7 +248,7 @@
 
 <!-- ═══════════ SNAKE ANIMATION ═══════════ -->
 
-## 🐍 Contribution Snake
+<!-- ## 🐍 Contribution Snake -->
 
 <!-- <div align="center">
 
@@ -263,8 +263,8 @@
 </div>
 
 ---
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%"/>
+<!-- 
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%"/> -->
 
 ---
 
