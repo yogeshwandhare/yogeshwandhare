@@ -218,7 +218,7 @@
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=yogeshwandhare&show_icons=true&theme=tokyonight&hide_border=true&title_color=a855f7&icon_color=7c3aed&text_color=e2e8f0&bg_color=0d1117&rank_icon=github&include_all_commits=true&count_private=true" width="49%" />
+<img src="https://raw.githubusercontent.com/yogeshwandhare/yogeshwandhare/main/profile/stats.svg" width="49%" />
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=yogeshwandhare&theme=tokyonight&hide_border=true&background=0d1117&stroke=a855f7&ring=7c3aed&fire=c084fc&currStreakNum=e2e8f0&sideNums=e2e8f0&currStreakLabel=a855f7&sideLabels=a855f7&dates=94a3b8" width="49%" />
 
 <br/><br/>
