@@ -16,7 +16,7 @@
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=2800&pause=900&color=A855F7&center=true&vCenter=true&multiline=false&width=700&height=50&lines=🤖+Machine+Learning+Enthusiast;📊+Data+Analyst+%26+Insight+Builder;🐍+Python+Developer;🧠+Deep+Learning+Explorer;🚀+Building+Intelligent+Systems" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=2800&pause=900&color=A855F7&center=true&vCenter=true&multiline=false&width=700&height=50&lines=%F0%9F%A4%96+Machine+Learning+Enthusiast;%F0%9F%93%8A+Data+Analyst+%26+Insight+Builder;%F0%9F%90%8D+Python+Developer;%F0%9F%A7%A0+Deep+Learning+Explorer;%F0%9F%9A%80+Building+Intelligent+Systems" alt="Typing SVG" />
 
 <br/><br/>
 
