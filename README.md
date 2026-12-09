@@ -154,7 +154,9 @@
 ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 
-[![View Project](https://img.shields.io/badge/View_Project-7c3aed?style=for-the-badge)](https://github.com/yogeshwandhare/SmartVision-v2)
+### View Project
+
+[![View Project](https://img.shields.io/badge/View_Project-7c3aed?style=for-the-badge&logo=github&logoColor=white)](https://github.com/yogeshwandhare/SmartVision-v2)
 
 </td>
 </tr>
