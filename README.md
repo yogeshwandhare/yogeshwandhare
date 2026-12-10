@@ -145,7 +145,7 @@
 <td width="50%" align="center">
 
 ### 👁️ SmartVision-v2
-<img src="https://media.giphy.com/media/3oKIPEqDGUULpEU0aQ/giphy.gif" width="220" alt="AI Video Monitoring"/>
+<img src="https://images.unsplash.com/photo-1557597774-9d273605dfa9?auto=format&fit=crop&w=440&h=260&q=80" width="220" alt="CCTV surveillance cameras for SmartVision video monitoring"/>
 
 > A local-first video monitoring prototype with live camera feeds, AI-assisted event detection, and a dashboard for human-reviewed security alerts.
 
