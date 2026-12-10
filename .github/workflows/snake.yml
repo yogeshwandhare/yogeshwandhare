@@ -5,6 +5,7 @@ on:
     branches: [main]
     paths:
       - .github/workflows/snake.yml
+      - README.md
   schedule:
     - cron: "0 0 * * *"
   workflow_dispatch:
@@ -31,6 +32,10 @@ jobs:
             output/github-contribution-grid-snake-dark.svg?palette=github-dark
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Verify generated animations
+        run: |
+          test -s output/github-contribution-grid-snake.svg
+          test -s output/github-contribution-grid-snake-dark.svg
       - name: Publish SVGs to output branch
         uses: crazy-max/ghaction-github-pages@v5
         with:
