@@ -142,9 +142,10 @@
 
 <table>
 <tr>
-<td colspan="2" align="center">
+<td width="50%" align="center">
 
-### SmartVision-v2
+### 👁️ SmartVision-v2
+<img src="https://media.giphy.com/media/3oKIPEqDGUULpEU0aQ/giphy.gif" width="220" alt="AI Video Monitoring"/>
 
 > A local-first video monitoring prototype with live camera feeds, AI-assisted event detection, and a dashboard for human-reviewed security alerts.
 
@@ -154,14 +155,9 @@
 ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 
-### View Project
-
-[![View Project](https://img.shields.io/badge/View_Project-7c3aed?style=for-the-badge&logo=github&logoColor=white)](https://github.com/yogeshwandhare/SmartVision-v2)
+[![View Project](https://img.shields.io/badge/🔗_View_Project-7c3aed?style=for-the-badge)](https://github.com/yogeshwandhare/SmartVision-v2)
 
 </td>
-</tr>
-
-<tr>
 <td width="50%" align="center">
 
 ### 📊 Sales Intelligence Dashboard
@@ -176,6 +172,9 @@
 [![View Project](https://img.shields.io/badge/🔗_View_Project-7c3aed?style=for-the-badge)](https://github.com/yogeshwandhare)
 
 </td>
+</tr>
+
+<tr>
 <td width="50%" align="center">
 
 ### 🤖 Customer Churn Predictor
@@ -190,9 +189,6 @@
 [![View Project](https://img.shields.io/badge/🔗_View_Project-7c3aed?style=for-the-badge)](https://github.com/yogeshwandhare)
 
 </td>
-</tr>
-
-<tr>
 <td width="50%" align="center">
 
 ### 🏡 House Price Predictor
@@ -207,6 +203,9 @@
 [![View Project](https://img.shields.io/badge/🔗_View_Project-7c3aed?style=for-the-badge)](https://github.com/yogeshwandhare)
 
 </td>
+</tr>
+
+<tr>
 <td width="50%" align="center">
 
 ### 📧 Spam Email Classifier
