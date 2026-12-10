@@ -267,17 +267,15 @@
 
 <!-- ═══════════ SNAKE ANIMATION ═══════════ -->
 
-<!-- ## 🐍 Contribution Snake -->
+## 🐍 Contribution Snake
 
-<!-- <div align="center">
+<div align="center">
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yogeshwandhare/yogeshwandhare/output/github-contribution-grid-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/yogeshwandhare/yogeshwandhare/output/github-contribution-grid-snake.svg" />
   <img alt="GitHub Snake Animation" src="https://raw.githubusercontent.com/yogeshwandhare/yogeshwandhare/output/github-contribution-grid-snake-dark.svg" />
 </picture>
-
-> ℹ️ To enable the snake: add a GitHub Action in your profile repo that generates the SVG on a schedule. -->
 
 </div>
 
