@@ -260,7 +260,7 @@
 
 <div align="center">
 
-[![Yogesh's GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=yogeshwandhare&bg_color=0d1117&color=a855f7&line=7c3aed&point=c084fc&area_color=7c3aed&area=true&hide_border=true&custom_title=Yogesh's%20Contribution%20Graph)](https://github.com/ashutosh00710/github-readme-activity-graph)
+[![Yogesh's GitHub Contribution Graph](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=yogeshwandhare&theme=tokyonight)](https://github.com/yogeshwandhare?tab=overview)
 
 </div>
 
